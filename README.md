@@ -18,3 +18,4 @@ University students and staff frequently experience delays when reporting classr
 - *Faster resolution times:* Centralized tucket routing and self-service FAQs eliminate manual handoffs and reduce wait times.
 - *24/7 Broad Network Access:* Students and faculty can submit and track requests from phones or laptops on or off campus.
 - *Improved Accountability & Planning:* Measured service logs help university IT identify recurring lab or network problems.
+- *Lower infrastructure overhead:* Using a cloud-hosted helpdesk avoids maintaining dedicated on-premise ticketing servers.
